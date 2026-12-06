@@ -42,11 +42,9 @@ Q_ALLIN       = "هل جميعهم متواجدين بالفروع؟"
 # Active roster: Arabic form name -> English roster name
 ROSTER = {
     "عدنان العربي":    "Adnan",
-    "علي اسماعيل":     "ALI ESMAIL",
     "عمر الجوهري":     "omar",
     "علام محمود":       "ALLAM",
     "اسلام مصطفى":     "Islam",
-    "نايف الزهراني":   "NAIF ALZAHRANI",
     "مقداد علي":       "Meqdad Ali",
     "ناريش جوشي":      "Naresh Joshe",
     "عبدالله الغانمي": "abdullah al ghanmi",
