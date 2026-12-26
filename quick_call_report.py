@@ -50,6 +50,7 @@ ROSTER = {
     "عبدالله الغانمي": "abdullah al ghanmi",
     "صلاح الدين":      "Salah Aldeen",
     "محمد سهيل":       "suhail",
+    "أنور نعمان":       "Anwar",
     "سوزان بادول":     "Sujan",
 }
 # Names in the form that are not area managers — ignored everywhere
